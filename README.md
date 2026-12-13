@@ -68,3 +68,12 @@ Voir dans `/01-Architecture/Tpology.png`
 ## 📄 Documentation
 
 Voir le rapport complet dans `/07-documentation/`.
+
+# Author
+
+**Salimata WELE**
+
+Telecommunications & IT Student
+Networking & Cybersecurity
+
+---
